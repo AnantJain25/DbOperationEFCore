@@ -4,13 +4,11 @@
 *.user
 *.userosscache
 *.sln.docstates
+*.csproj.user
 
-# Build folders
+# Build output
 bin/
 obj/
-
-# Rider
-.idea/
 
 # VS Code
 .vscode/
